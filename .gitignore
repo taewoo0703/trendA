@@ -1,0 +1,55 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv
+venv
+ENV
+env/
+.env
+.conda/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Project Specific Data & Cache
+# 수집된 주가 데이터 캐시 및 결과물은 용량이 크거나 보안상 제외하는 것이 좋습니다.
+data/cache/
+*.csv
+*.xlsx
+*.parquet
+*.pickle
+*.pkl
+
+# Logs
+*.log
